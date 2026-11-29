@@ -1,7 +1,7 @@
 # React Lab Exercise 12(A): Simulating a Simple SPA Using React
 
-## Name: Aravindan T
-## Roll no: 2305001003
+## Name: Nithin Bilgates C
+## Roll no: 2305001022
 ## Department: CSE
 
 ## AIM
